@@ -48,10 +48,12 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.CloudOff
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Restore
 import androidx.compose.material.icons.filled.Security
+import androidx.compose.material.icons.filled.SettingsBackupRestore
 import androidx.compose.material.icons.filled.Storage
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.VisibilityOff
@@ -690,7 +692,7 @@ private fun OobeHeader(
                                     1 -> Icons.Default.CalendarMonth
                                     2 -> Icons.Default.Tune
                                     3 -> Icons.Default.Notifications
-                                    else -> Icons.Default.Lock
+                                    else -> Icons.Default.Security
                                 },
                                 contentDescription = null,
                                 tint = MaterialTheme.colorScheme.onPrimaryContainer,
@@ -986,14 +988,14 @@ private fun OnboardingStep3Privacy() {
         }
         item {
             WellbeingTipCard(
-                icon = Icons.Default.Lock,
+                icon = Icons.Default.CloudOff,
                 title = stringResource(R.string.onboarding_tip2_title),
                 description = stringResource(R.string.onboarding_tip2_desc)
             )
         }
         item {
             WellbeingTipCard(
-                icon = Icons.Default.Security,
+                icon = Icons.Default.SettingsBackupRestore,
                 title = stringResource(R.string.onboarding_tip3_title),
                 description = stringResource(R.string.onboarding_tip3_desc)
             )
